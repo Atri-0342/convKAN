@@ -5,8 +5,7 @@
     pytest                                  # tests for KANLinear
     python experiments/iris_compare.py      # KAN vs MLP, 5 seeds
 
-    python experiments/train_images.py --dataset mnist --models ref ref_bn a1 a2 --seeds 0 1 2 --epochs 10
-    python experiments/summarize.py         # table from experiments/results.csv
+    python experiments/train_images.py --dataset mnist --models cnn cnn_kan kanconv kanconv_kan --seeds 0 1 2 --epochs 10
 
 ## Model Architectures
 
