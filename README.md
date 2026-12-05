@@ -1,9 +1,5 @@
 # kan-conv — KAN image classification project
 
-Build order (see KAN_Project_Plan.docx):
-1. Setup + baseline  2. Iris repair  3. KANLinear (done)  4. MNIST pipeline
-5. Reference CNN  6. Approach A (CNN + KAN)   (done)  7. KANConv2d  8. Approach B  9. Compare  10. Improve
-
 ## Run
     pip install -r requirements.txt
     pytest                                  # tests for KANLinear
